@@ -23,7 +23,7 @@
 - **Foundation:** Strong background in Data Structures, Algorithms, and Operating Systems.
 
 ### 📬 Reach Me
-- **Email:** [lnoxy3g@gmail.com](mailto:lnoxy3g@gmail.com)
+- **Email:** [xiay3g@gmail.com](mailto:lnoxy3g@gmail.com)
 - **Location:** Shenzhen 🏖 (formerly Nanjing 🦆)
 
 ---
